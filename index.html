@@ -3,153 +3,204 @@
 <head>
 <meta charset="utf-8">
 <title>Tarek &amp; Toka | Wedding Invitation</title>
-<meta name="claude:search" content="Bilingual (English and Arabic) romantic floral wedding invitation for Tarek and Toka, 7 January 2027 at The Guard Hotel, Cairo. Opens with an animated envelope, then shows a live countdown, venue map link, piano music player and an RSVP form. Ivory, blush and champagne-gold palette.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta property="og:title" content="Tarek & Toka | 07 January 2027">
 <meta property="og:description" content="You are invited to the wedding of Tarek & Toka. | دعوة لحضور زفاف طارق وتقي">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://wedding-zeta-ashen.vercel.app/og.jpg">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Lato:wght@300;400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--ivory:#FBF7F2;--blush:#EBD9D5;--gold:#D6BEA0;--rose:#B98D8C;--brown:#59453F;color-scheme:light;
---hf:'Cormorant Garamond','Amiri',serif;--bf:'Lato','Noto Naskh Arabic',sans-serif}
-html[lang=ar]{--hf:'Amiri','Cormorant Garamond',serif;--bf:'Noto Naskh Arabic','Lato',sans-serif}
+:root{--ivory:#FBF7F2;--blush:#F3DCD8;--gold:#C9A66B;--rose:#B98D8C;--red:#8E1B2E;--red2:#B3263E;--wine:#4A0B16;--brown:#4A2F2C;color-scheme:light;
+--hf:'Cormorant Garamond','Amiri',serif;--nf:'Great Vibes','Cormorant Garamond',cursive;--bf:'Lato','Noto Naskh Arabic',sans-serif}
+html[lang=ar]{--hf:'Amiri','Cormorant Garamond',serif;--nf:'Amiri',serif;--bf:'Noto Naskh Arabic','Lato',sans-serif}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;background:var(--ivory)}
-body{background:var(--ivory);color:var(--brown);font-family:var(--bf);line-height:1.8;overflow-x:hidden;
-background-image:radial-gradient(circle at 20% 10%,#fff6 0,#0000 40%),radial-gradient(circle at 80% 90%,var(--blush)66 0,#0000 45%)}
+body{background:var(--ivory);color:var(--brown);font-family:var(--bf);line-height:1.8;overflow-x:hidden}
 h1,h2,h3{font-family:var(--hf);font-weight:400}
 section{padding:84px 22px;max-width:760px;margin:auto;text-align:center;opacity:0;transform:translateY(24px);transition:opacity 1s,transform 1s}
 section.in{opacity:1;transform:none}
-h2{font-size:clamp(2rem,6vw,2.8rem);color:var(--rose);letter-spacing:.06em}
-.sub{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+h2{font-size:clamp(2rem,6vw,2.8rem);color:var(--red);letter-spacing:.06em}
+.sub{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
 html[lang=ar] .sub,html[lang=ar] h2{letter-spacing:0}
-.sep{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0 26px;color:var(--gold)}
+.sep{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px 0 26px;color:var(--red2)}
 .sep i{height:1px;width:0;background:var(--gold);transition:width 1.4s}
-section.in .sep i{width:70px}
-.btn{display:inline-block;border:1px solid var(--gold);background:var(--brown);color:var(--ivory);padding:14px 34px;border-radius:40px;font:400 .85rem var(--bf);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;min-height:48px;transition:.3s}
+section.in .sep i,#hero .sep i{width:70px}
+.btn{display:inline-block;border:1px solid var(--gold);background:var(--red);color:var(--ivory);padding:14px 34px;border-radius:40px;font:400 .85rem var(--bf);letter-spacing:.18em;text-transform:uppercase;text-decoration:none;cursor:pointer;min-height:48px;transition:.3s}
 html[lang=ar] .btn{letter-spacing:0;font-size:1rem}
-.btn:hover{background:var(--rose);transform:translateY(-2px);box-shadow:0 8px 20px #59453f33}
-.btn.ghost{background:transparent;color:var(--brown)}
+.btn:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 8px 20px #6b734044}
+.btn.ghost{background:transparent;color:var(--red)}
 .btn:disabled{opacity:.5;cursor:wait}
-/* top bar */
 #bar{position:fixed;top:0;inset-inline:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;pointer-events:none;opacity:0;transition:opacity 1s}
 body.open #bar{opacity:1}
 #bar>*{pointer-events:auto}
-.pill{background:#fbf7f2e6;border:1px solid var(--gold);border-radius:30px;padding:4px 6px;display:flex;gap:2px;backdrop-filter:blur(6px)}
-.pill button{border:0;background:none;color:var(--brown);font:700 .75rem var(--bf);padding:8px 12px;border-radius:20px;cursor:pointer;min-height:36px}
-.pill button.on{background:var(--brown);color:var(--ivory)}
+.pill{background:#fbf7f2ee;border:1px solid var(--gold);border-radius:30px;padding:4px 6px;display:flex;gap:2px;backdrop-filter:blur(6px)}
+.pill button{border:0;background:none;color:var(--red);font:700 .75rem var(--bf);padding:8px 12px;border-radius:20px;cursor:pointer;min-height:36px}
+.pill button.on{background:var(--red);color:var(--ivory)}
 #music{width:46px;height:46px;justify-content:center;align-items:center;padding:0;gap:3px}
-#music b{width:3px;height:6px;background:var(--rose);border-radius:2px}
+#music b{width:3px;height:6px;background:var(--red2);border-radius:2px}
 #music.play b{animation:eq 1s infinite ease-in-out}
 #music.play b:nth-child(2){animation-delay:.2s}#music.play b:nth-child(3){animation-delay:.4s}
 @keyframes eq{50%{height:18px}}
-#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,30px);background:var(--brown);color:var(--ivory);padding:10px 18px;border-radius:12px;font-size:.85rem;opacity:0;transition:.4s;z-index:60;max-width:88vw;text-align:center}
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,30px);background:var(--wine);color:var(--ivory);padding:10px 18px;border-radius:12px;font-size:.85rem;opacity:0;transition:.4s;z-index:60;max-width:88vw;text-align:center}
 #toast.show{opacity:1;transform:translate(-50%,0)}
 /* envelope */
-#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 40%,#fffaf4,var(--blush));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:20px;text-align:center;transition:opacity 1.2s,visibility 1.2s}
+#intro{position:fixed;inset:0;z-index:50;background:radial-gradient(circle at 50% 38%,#a52339,var(--wine) 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:20px;text-align:center;transition:opacity 1.2s,visibility 1.2s}
 #intro.gone{opacity:0;visibility:hidden}
-#intro h1{font-size:clamp(1.8rem,6vw,2.6rem);color:var(--rose)}
+#intro .sub{color:var(--gold);font-size:.95rem}
 .env{position:relative;width:min(84vw,360px);aspect-ratio:3/2;perspective:900px;margin-top:20px}
-.env .back{position:absolute;inset:0;background:#f4e8e2;border-radius:6px;box-shadow:0 18px 40px #59453f33}
-.card{position:absolute;left:6%;right:6%;top:6%;bottom:6%;background:var(--ivory);border:1px solid var(--gold);border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;transition:transform 1.4s .7s cubic-bezier(.3,.7,.2,1),z-index 0s .8s}
-.card span{font:italic 1.9rem 'Cormorant Garamond',serif;color:var(--brown);opacity:0;transition:opacity 1s 1.6s}
-.card small{font-size:.65rem;letter-spacing:.3em;color:var(--gold);opacity:0;transition:opacity 1s 1.6s}
-.front{position:absolute;inset:0;z-index:3;border-radius:6px;background:linear-gradient(135deg,#f9eee9 50%,#0000 50%),linear-gradient(225deg,#f6e6e0 50%,#0000 50%);filter:drop-shadow(0 -2px 6px #59453f1a)}
-.front::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#f1ddd6 50%,#0000 50%);clip-path:polygon(0 100%,50% 38%,100% 100%)}
-.flap{position:absolute;left:0;right:0;top:0;height:58%;z-index:4;background:#efd9d2;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s .35s,z-index 0s .6s;border-top:1px solid var(--gold)}
-.seal{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;z-index:6;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ecd9bd,var(--gold) 60%,#b99d7c);color:var(--brown);display:grid;place-items:center;font:600 1.05rem 'Cormorant Garamond',serif;box-shadow:0 4px 10px #59453f55,inset 0 0 0 4px #fff3;transition:transform .6s,opacity .6s}
+.env .back{position:absolute;inset:0;background:#6a1424;border-radius:6px;box-shadow:0 22px 50px #0007}
+.card{position:absolute;left:6%;right:6%;top:6%;bottom:6%;background:var(--ivory);border:1px solid var(--gold);border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:2;transition:transform 1.4s .7s cubic-bezier(.3,.7,.2,1),z-index 0s .8s;box-shadow:inset 0 0 0 5px var(--ivory),inset 0 0 0 6px #c9a66b88}
+.card span{font:2.1rem 'Great Vibes',cursive;color:var(--red);opacity:0;transition:opacity 1s 1.6s}
+.card small{font-size:.65rem;letter-spacing:.3em;color:var(--gold);font-weight:700;opacity:0;transition:opacity 1s 1.6s}
+.front{position:absolute;inset:0;z-index:3;border-radius:6px;background:linear-gradient(135deg,#8c1b2f 50%,#0000 50%),linear-gradient(225deg,#7c1628 50%,#0000 50%);filter:drop-shadow(0 -2px 6px #0003)}
+.front::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,#6f1223 50%,#0000 50%);clip-path:polygon(0 100%,50% 38%,100% 100%)}
+.flap{position:absolute;left:0;right:0;top:0;height:58%;z-index:4;background:#a02238;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .9s .35s,z-index 0s .6s}
+.seal{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;z-index:6;border-radius:50%;background:radial-gradient(circle at 35% 30%,#e0546b,var(--red2) 55%,#6d0f20);color:#f3dfae;display:grid;place-items:center;font:600 1.05rem 'Cormorant Garamond',serif;box-shadow:0 4px 12px #0008,inset 0 0 0 3px #f3dfae55;transition:transform .6s,opacity .6s}
 .opened .seal{transform:scale(1.5) rotate(30deg);opacity:0}
 .opened .flap{transform:rotateX(180deg);z-index:1}
 .opened .card{transform:translateY(-62%) scale(1.12);z-index:5}
 .opened .card span,.opened .card small{opacity:1}
 /* hero */
-#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;max-width:none;position:relative;overflow:hidden}
-#hero h1{font-size:clamp(3.2rem,15vw,7rem);line-height:1.05;color:var(--brown);font-style:italic;font-weight:400}
-html[lang=ar] #hero h1{font-style:normal;font-weight:700}
-#hero h1 em{display:block;font-size:.4em;color:var(--gold);font-style:normal}
+#hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;max-width:none;position:relative;overflow:hidden;color:var(--ivory);background:radial-gradient(circle at 50% 30%,#a52339,var(--wine) 80%)}
+#hero::after{content:"";position:absolute;inset:14px;border:1px solid #c9a66b88;border-radius:6px;pointer-events:none}
+#hero h1{font:clamp(3.6rem,17vw,7.5rem)/1 var(--nf);color:#f3dfae;text-shadow:0 4px 24px #0006}
+html[lang=ar] #hero h1{font-weight:700;line-height:1.3}
+#hero h1 em{display:block;font-size:.45em;color:var(--ivory);font-style:normal;opacity:.9}
 #hero p{max-width:440px;margin-top:18px}
-.rose{position:absolute;width:min(46vw,230px);opacity:.9;pointer-events:none;animation:sway 9s ease-in-out infinite alternate}
+#hero .sub{color:var(--gold)}
+#hero .sep{color:var(--gold)}
+.rose{position:absolute;width:min(46vw,230px);pointer-events:none;animation:sway 9s ease-in-out infinite alternate}
 .rose.a{top:-30px;inset-inline-start:-40px}
 .rose.b{bottom:-40px;inset-inline-end:-40px;transform:rotate(160deg);animation-delay:-4s}
 @keyframes sway{to{transform:rotate(8deg) translateY(10px)}}
 #petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
-#petals i{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,var(--blush),var(--rose));opacity:.7;animation:fall linear infinite}
+#petals i{position:absolute;top:-30px;width:12px;height:16px;border-radius:70% 0 70% 0;background:linear-gradient(135deg,#e88a98,var(--red2));opacity:.65;animation:fall linear infinite}
 @keyframes fall{to{transform:translate(60px,110vh) rotate(540deg)}}
-/* details */
-.date{font-family:var(--hf);font-size:clamp(1.7rem,6vw,2.4rem);margin:6px 0}
-.cal{width:86px;margin:0 auto 14px;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#fff9}
-.cal b{display:block;background:var(--rose);color:#fff;font-size:.7rem;letter-spacing:.2em;padding:2px}
-.cal span{font:600 2.3rem var(--hf);line-height:1.3}
+/* couple */
+.couple{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;margin-top:12px}
+.who{padding:18px 6px}
+.mono{width:92px;height:92px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font:3rem var(--nf);color:var(--red);background:radial-gradient(circle,#fff,var(--blush));border:2px solid var(--gold);box-shadow:0 0 0 6px var(--ivory),0 0 0 7px var(--gold),0 10px 24px #6b734033}
+.who h3{font:2.4rem var(--nf);color:var(--red);line-height:1.2}
+html[lang=ar] .who h3{font:700 2rem 'Amiri',serif}
+.heart{font-size:2rem;color:var(--red2);animation:beat 1.6s infinite}
+@keyframes beat{50%{transform:scale(1.2)}}
+.date{font-family:var(--hf);font-size:clamp(1.7rem,6vw,2.4rem);margin:6px 0;color:var(--red)}
+.cal{width:86px;margin:0 auto 14px;border:1px solid var(--gold);border-radius:8px;overflow:hidden;background:#fff}
+.cal b{display:block;background:var(--red);color:#fff;font-size:.7rem;letter-spacing:.2em;padding:2px}
+.cal span{font:600 2.3rem var(--hf);line-height:1.3;color:var(--red)}
 .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
-/* countdown */
 #cd{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}
-#cd div{background:#fff8;border:1px solid var(--gold);border-radius:14px;padding:16px 4px;box-shadow:0 6px 18px #59453f14}
-#cd b{display:block;font:600 clamp(1.8rem,8vw,3rem) var(--hf);color:var(--rose);line-height:1.1;font-variant-numeric:tabular-nums}
+#cd div{background:#fff;border:1px solid var(--gold);border-radius:14px;padding:16px 4px;box-shadow:0 6px 18px #6b73401f;border-top:4px solid var(--red)}
+#cd b{display:block;font:600 clamp(1.8rem,8vw,3rem) var(--hf);color:var(--red);line-height:1.1;font-variant-numeric:tabular-nums}
 #cd b.t{animation:tick .4s}
 @keyframes tick{from{opacity:.3;transform:translateY(-6px)}}
 #cd small{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase}
 html[lang=ar] #cd small{letter-spacing:0;font-size:.95rem}
-#done{font:italic 1.8rem var(--hf);color:var(--rose);display:none}
-/* rsvp */
-form{text-align:start;background:#fff9;border:1px solid var(--gold);border-radius:18px;padding:26px 22px;margin-top:24px;box-shadow:0 10px 30px #59453f14}
+#done{font:italic 1.8rem var(--hf);color:var(--red);display:none}
+.band{background:linear-gradient(var(--blush),var(--ivory));max-width:none}
+.band>*{max-width:700px;margin-inline:auto}
+form{text-align:start;background:#fff;border:1px solid var(--gold);border-radius:18px;padding:26px 22px;margin-top:24px;box-shadow:0 10px 30px #6b73401a}
 label{display:block;font-size:.85rem;margin:14px 0 4px;font-weight:700}
-input,textarea,select{width:100%;font:1rem var(--bf);color:var(--brown);background:var(--ivory);border:1px solid var(--gold);border-radius:10px;padding:12px;min-height:48px}
-input:focus,textarea:focus{outline:2px solid var(--rose);outline-offset:1px}
+input,textarea{width:100%;font:1rem var(--bf);color:var(--brown);background:var(--ivory);border:1px solid var(--gold);border-radius:10px;padding:12px;min-height:48px}
+input:focus,textarea:focus{outline:2px solid var(--red2);outline-offset:1px}
 .opts{display:grid;gap:8px}
 .opt{display:flex;align-items:center;gap:10px;border:1px solid var(--gold);border-radius:10px;padding:12px;cursor:pointer;margin:0;font-weight:400}
-.opt input{width:20px;min-height:0;accent-color:var(--rose)}
+.opt input{width:20px;min-height:0;accent-color:var(--red)}
 .err{color:#a4413f;font-size:.8rem;min-height:1.1em}
 #ok{display:none;padding:30px 10px}
-#ok h3{font-size:2rem;color:var(--rose)}
+#ok h3{font-size:2rem;color:var(--red)}
 .note{font-size:.75rem;opacity:.7;margin-top:10px}
-footer{padding:50px 20px calc(60px + env(safe-area-inset-bottom,0px));text-align:center;font:italic 1.5rem var(--hf);color:var(--rose)}
+footer{padding:50px 20px calc(60px + env(safe-area-inset-bottom,0px));text-align:center;font:2rem var(--nf);color:var(--ivory);background:var(--wine)}
+footer small{display:block;font:.8rem var(--bf);letter-spacing:.3em;color:var(--gold)}
 [data-l=ar]{display:none}
 html[lang=ar] [data-l=en]{display:none}
 html[lang=ar] [data-l=ar]{display:revert}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01s!important}html{scroll-behavior:auto}#petals{display:none}}
+:root{--ivory:#FBF6EA;--blush:#F1E6CF;--gold:#B9A878;--rose:#8a9462;--red:#6B7340;--red2:#7d8650;--wine:#3f4526;--brown:#4a4a2e}
+#intro{background:radial-gradient(circle at 50% 40%,#fbf4e2,#eadfc3 80%)}
+#intro .sub{color:var(--red)}
+#intro>*:not(.deco){position:relative;z-index:2}
+.env .back{background:#7b8556}
+.front{background:linear-gradient(135deg,#8a9462 50%,#0000 50%),linear-gradient(225deg,#7f8958 50%,#0000 50%)}
+.front::after{background:linear-gradient(to top,#737d4e 50%,#0000 50%)}
+.flap{background:#97a06c}
+.seal{background:radial-gradient(circle at 35% 30%,#b3bb84,#6b7340 55%,#444a26);color:#f6efd4;box-shadow:0 4px 12px #0006,inset 0 0 0 3px #f6efd455}
+#hero{color:var(--brown);background:radial-gradient(circle at 50% 35%,#fbf4e2,#efe3c6 85%)}
+#hero h1{color:var(--red);text-shadow:none}
+#hero h1 em{color:var(--gold)}
+#hero .sub,#hero .sep{color:var(--red)}
+#hero::after{border-color:#b9a87866}
+#hero>*:not(.deco){position:relative;z-index:2}
+.deco{position:absolute;pointer-events:none;z-index:0;height:auto}
+#hero .deco{z-index:1}
+.deco.tl{top:0;left:0;width:min(52vw,300px);-webkit-mask-image:radial-gradient(ellipse at top left,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse at top left,#000 52%,transparent 80%)}
+.deco.tr{top:0;right:0;width:min(58vw,330px);-webkit-mask-image:radial-gradient(ellipse at top right,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse at top right,#000 52%,transparent 80%)}
+.deco.bl{bottom:0;left:0;width:min(62vw,360px);-webkit-mask-image:radial-gradient(ellipse at bottom left,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse at bottom left,#000 52%,transparent 80%)}
+.deco.br{bottom:0;right:0;width:min(52vw,300px);-webkit-mask-image:radial-gradient(ellipse at bottom right,#000 52%,transparent 80%);mask-image:radial-gradient(ellipse at bottom right,#000 52%,transparent 80%)}
+.rose{display:none}
+#petals i{background:linear-gradient(135deg,#fffaf0,#e3d5ae);box-shadow:0 0 0 1px #c9b98a66}
+#intro #reveal{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:16px;opacity:0;visibility:hidden;transition:opacity 1.2s .5s,visibility 1.2s .5s}
+#intro.rv #reveal{opacity:1;visibility:visible}
+#intro.rv>*:not(.deco):not(#reveal){opacity:0;visibility:hidden;transition:opacity .9s,visibility .9s}
+#reveal img{max-height:78svh;max-width:92vw;width:auto;height:auto;border-radius:6px;box-shadow:0 0 0 6px var(--ivory),0 0 0 7px var(--gold),0 24px 50px #3f452666}
+.card{background:var(--ivory) url(invite.webp) center 6%/cover no-repeat}
+.card small,.card span{display:none}
+#ok h3{font-size:1.8rem;line-height:1.3}
+#okt{max-width:460px;margin:12px auto 0}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute"><defs>
-<radialGradient id="rg" cx=".4" cy=".35"><stop offset="0" stop-color="#f6e4df"/><stop offset=".6" stop-color="#EBD9D5"/><stop offset="1" stop-color="#B98D8C"/></radialGradient>
+<radialGradient id="rg" cx=".4" cy=".35"><stop offset="0" stop-color="#ee8d9b"/><stop offset=".6" stop-color="#B3263E"/><stop offset="1" stop-color="#6d0f20"/></radialGradient>
 <symbol id="rose" viewBox="0 0 200 200">
-<g fill="#9db08f" opacity=".75"><path d="M100 100C60 40 20 50 10 20c40-10 80 20 90 80z"/><path d="M100 100c50-50 90-30 100-60-40-20-90 10-100 60z"/><path d="M100 100c-60 30-70 80-95 95 40 10 90-20 95-95z"/></g>
-<g fill="url(#rg)" stroke="#B98D8C" stroke-width=".8" stroke-opacity=".6"><circle cx="100" cy="100" r="46"/><circle cx="100" cy="100" r="35" fill="#EBD9D5"/><circle cx="100" cy="100" r="25" fill="url(#rg)"/><circle cx="100" cy="100" r="14" fill="#EBD9D5"/><circle cx="102" cy="98" r="6" fill="#B98D8C"/></g></symbol>
+<g fill="#7f9a72" opacity=".85"><path d="M100 100C60 40 20 50 10 20c40-10 80 20 90 80z"/><path d="M100 100c50-50 90-30 100-60-40-20-90 10-100 60z"/><path d="M100 100c-60 30-70 80-95 95 40 10 90-20 95-95z"/></g>
+<g fill="url(#rg)" stroke="#6d0f20" stroke-width=".8" stroke-opacity=".5"><circle cx="100" cy="100" r="46"/><circle cx="100" cy="100" r="35" fill="#c63a52"/><circle cx="100" cy="100" r="25" fill="url(#rg)"/><circle cx="100" cy="100" r="14" fill="#c63a52"/><circle cx="102" cy="98" r="6" fill="#6d0f20"/></g></symbol>
 </defs></svg>
-
 <div id="petals" aria-hidden="true"></div>
 
-<div id="intro">
+<div id="intro"><img class="deco tl" src="deco-tl.webp" alt="" aria-hidden="true"><img class="deco br" src="deco-br.webp" alt="" aria-hidden="true">
 <p class="sub"><span data-l="en">A Special Invitation</span><span data-l="ar">دعوة خاصة</span></p>
 <div class="env" id="env" aria-hidden="true">
 <div class="back"></div>
 <div class="card"><small>07 · 01 · 2027</small><span>Tarek &amp; Toka</span></div>
 <div class="front"></div><div class="flap"></div><div class="seal">T&amp;T</div>
 </div>
-<button class="btn" id="openBtn"><span data-l="en">Open Invitation</span><span data-l="ar">افتح الدعوة</span></button>
-<div class="pill" style="margin-top:6px"><button data-lang="en" class="on">EN</button><button data-lang="ar">العربية</button></div>
+<button class="btn" id="openBtn" style="background:var(--gold);color:var(--wine)"><span data-l="en">Open Invitation</span><span data-l="ar">افتح الدعوة</span></button>
+<div class="pill"><button data-lang="en" class="on">EN</button><button data-lang="ar">العربية</button></div>
+<div id="reveal"><img src="invite.webp" alt="Tarek &amp; Toka"><button class="btn" id="enterBtn" style="background:var(--gold);color:var(--wine)"><span data-l="en">Enter</span><span data-l="ar">ادخل</span></button></div>
 </div>
 
 <div id="bar">
-<div class="pill" id="langs"><button data-lang="en" class="on">EN</button><button data-lang="ar">العربية</button></div>
-<button class="pill" id="music" aria-label="Music" title="Music"><b></b><b></b><b></b></button>
+<div class="pill"><button data-lang="en" class="on">EN</button><button data-lang="ar">العربية</button></div>
+<button class="pill" id="music" aria-label="Music"><b></b><b></b><b></b></button>
 </div>
 <div id="toast" role="status"></div>
 <audio id="aud" loop preload="none" src="romantic-piano.mp3"></audio>
 
 <main>
 <section id="hero" class="in">
-<svg class="rose a" aria-hidden="true"><use href="#rose"/></svg><svg class="rose b" aria-hidden="true"><use href="#rose"/></svg>
+<img class="deco tl" src="deco-tl.webp" alt="" aria-hidden="true"><img class="deco tr" src="deco-tr.webp" alt="" aria-hidden="true"><img class="deco bl" src="deco-bl.webp" alt="" aria-hidden="true"><img class="deco br" src="deco-br.webp" alt="" aria-hidden="true">
 <p class="sub"><span data-l="en">The Wedding of</span><span data-l="ar">حفل زفاف</span></p>
-<h1><span data-l="en">TAREK<em>&amp;</em>TOKA</span><span data-l="ar">طارق<em>&amp;</em>تقي</span></h1>
+<h1><span data-l="en">Tarek<em>&amp;</em>Toka</span><span data-l="ar">طارق<em>&amp;</em>تقي</span></h1>
 <div class="sep"><i></i>❀<i></i></div>
-<p><span data-l="en">Together with their families, invite you to celebrate their wedding.</span><span data-l="ar">يتشرف طارق وتقي بدعوتكم لمشاركتهم فرحتهم واحتفالهم بيوم زفافهم.</span></p>
+<p><span data-l="en">With hearts full of love and joy, we invite you to celebrate the beginning of our forever.</span><span data-l="ar">بقلوبٍ يملؤها الحب والفرح، ندعوكم لمشاركتنا الاحتفال ببداية أبديّتنا.</span></p>
 </section>
 
-<section id="day">
+<section id="couple">
+<p class="sub"><span data-l="en">The Groom &amp; The Bride</span><span data-l="ar">العريس والعروس</span></p>
+<div class="sep"><i></i>❀<i></i></div>
+<div class="couple">
+<div class="who"><div class="mono">T</div><p class="sub"><span data-l="en">The Groom</span><span data-l="ar">العريس</span></p><h3><span data-l="en">Tarek</span><span data-l="ar">طارق</span></h3></div>
+<div class="heart">❀</div>
+<div class="who"><div class="mono">T</div><p class="sub"><span data-l="en">The Bride</span><span data-l="ar">العروس</span></p><h3><span data-l="en">Toka</span><span data-l="ar">تقي</span></h3></div>
+</div>
+</section>
+
+<section id="day" class="band">
 <p class="sub"><span data-l="en">The Wedding Day</span><span data-l="ar">يوم الزفاف</span></p>
 <h2><span data-l="en">The Wedding Day</span><span data-l="ar">يوم الزفاف</span></h2>
 <div class="sep"><i></i>❀<i></i></div>
@@ -158,7 +209,6 @@ html[lang=ar] [data-l=ar]{display:revert}
 <p><span data-l="en">Reception: 6:00 PM</span><span data-l="ar">الساعة السادسة مساءً</span></p>
 <p><span data-l="en">The Guard Hotel, Cairo, Egypt</span><span data-l="ar">فندق ذا جارد، القاهرة، مصر</span></p>
 <div class="btns"><a class="btn ghost" id="calBtn" target="_blank" rel="noopener"><span data-l="en">Add to Calendar</span><span data-l="ar">أضف إلى التقويم</span></a></div>
-
 <div style="margin-top:56px">
 <p class="sub"><span data-l="en">Counting down</span><span data-l="ar">العد التنازلي</span></p>
 <div id="cd">
@@ -172,7 +222,7 @@ html[lang=ar] [data-l=ar]{display:revert}
 </section>
 
 <section id="venue">
-<p class="sub"><span data-l="en">The Wedding Venue</span><span data-l="ar">موقع الحفل</span></p>
+<p class="sub"><span data-l="en">Join us at</span><span data-l="ar">انضموا إلينا في</span></p>
 <h2><span data-l="en">The Wedding Venue</span><span data-l="ar">موقع الحفل</span></h2>
 <div class="sep"><i></i>❀<i></i></div>
 <p class="date"><span data-l="en">The Guard Hotel</span><span data-l="ar">فندق ذا جارد</span></p>
@@ -180,7 +230,7 @@ html[lang=ar] [data-l=ar]{display:revert}
 <div class="btns"><a class="btn" href="https://maps.app.goo.gl/jCRLzsr1TFJ2d17V9" target="_blank" rel="noopener"><span data-l="en">Get Directions</span><span data-l="ar">احصل على الاتجاهات</span></a></div>
 </section>
 
-<section id="rsvp">
+<section id="rsvp" class="band">
 <p class="sub">RSVP</p>
 <h2><span data-l="en">Will you join us?</span><span data-l="ar">تأكيد الحضور</span></h2>
 <div class="sep"><i></i>❀<i></i></div>
@@ -197,69 +247,59 @@ html[lang=ar] [data-l=ar]{display:revert}
 <input id="c" type="number" min="1" max="10" inputmode="numeric" value="1"><div class="err" id="ec"></div></div>
 <label for="p"><span data-l="en">Phone number (optional)</span><span data-l="ar">رقم الهاتف (اختياري)</span></label>
 <input id="p" type="tel" inputmode="tel" autocomplete="tel" maxlength="20"><div class="err" id="ep"></div>
-<label for="msg"><span data-l="en">Personal message (optional)</span><span data-l="ar">رسالة (اختياري)</span></label>
+<label for="msg"><span data-l="en">Leave Us Some Love</span><span data-l="ar">اتركوا لنا بعض الحب</span></label>
 <textarea id="msg" rows="3" maxlength="400"></textarea>
 <input id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px">
 <div style="text-align:center;margin-top:20px"><button class="btn" id="sb" type="submit"><span data-l="en">Send RSVP</span><span data-l="ar">إرسال التأكيد</span></button></div>
 </form>
-<div id="ok"><h3><span data-l="en">Thank you ♡</span><span data-l="ar">شكرًا لكم ♡</span></h3>
-<p id="okt"></p><p class="note" id="prev"></p></div>
+<div id="ok"><h3 id="okh"></h3><p id="okt"></p><p class="note" id="prev"></p></div>
 </section>
 </main>
-<footer>T &amp; T · 07.01.2027</footer>
+<footer>Tarek &amp; Toka<small>07 · 01 · 2027</small></footer>
 
 <script>
-// ===== CENTRAL CONFIG: edit wedding details here =====
 const CONFIG={
- date:{y:2027,m:1,d:7,h:18,min:0},      // Cairo local time
- utcOffsetHours:2,                       // Cairo in January = UTC+2 (no DST in winter)
- durationHours:3,                        // PLACEHOLDER: calendar event length, not confirmed. Change as needed.
+ date:{y:2027,m:1,d:7,h:18,min:0},
+ utcOffsetHours:2,
+ durationHours:3, // placeholder event length, change if you like
  venue:'The Guard Hotel',
  address:'El Saaqah Street, off El Thawra Street, Sheraton Al Matar, El Nozha, Cairo, Egypt',
- maps:'https://maps.app.goo.gl/jCRLzsr1TFJ2d17V9',
- rsvpEndpoint:'https://tizckegwepsfzlicvxdz.supabase.co/functions/v1/rapid-task'                         // Supabase Edge Function URL (works only on your own hosting)
+ rsvpEndpoint:'https://tizckegwepsfzlicvxdz.supabase.co/functions/v1/rapid-task'
 };
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let lang='en';
 const T={
- en:{req:'Please enter your name.',att:'Please choose an option.',cnt:'Enter a number from 1 to 10.',ph:'Enter a valid phone number.',yes:'We are so happy you will be with us.',no:'We will miss you, and thank you for letting us know.',prev:'Preview mode: this response was not saved.',nomusic:'Music file not found yet. Add music/romantic-piano.mp3',fail:'Could not send. Please try again.'},
- ar:{req:'يرجى إدخال الاسم.',att:'يرجى اختيار أحد الخيارين.',cnt:'أدخل رقمًا من ١ إلى ١٠.',ph:'أدخل رقم هاتف صحيح.',yes:'يسعدنا حضوركم ويشرفنا وجودكم.',no:'سنفتقدكم، وشكرًا لإبلاغنا.',prev:'وضع المعاينة: لم يتم حفظ هذا الرد.',nomusic:'ملف الموسيقى غير موجود بعد. أضف music/romantic-piano.mp3',fail:'تعذر الإرسال. حاول مرة أخرى.'}
+ en:{req:'Please enter your name.',att:'Please choose an option.',cnt:'Enter a number from 1 to 10.',ph:'Enter a valid phone number.',yesH:"Our Hearts Are Happy You're Coming! 🤍",yes:"Thank you for sharing our happiness. We can't wait to celebrate love and make beautiful memories together! ♡",noH:"We'll Miss You 🤍",no:"Thank you for letting us know. You will be in our hearts on our special day. ♡",prev:'Preview mode: this response was not saved.',nomusic:'Music file not found.',fail:'Could not send. Please try again.'},
+ ar:{req:'يرجى إدخال الاسم.',att:'يرجى اختيار أحد الخيارين.',cnt:'أدخل رقمًا من ١ إلى ١٠.',ph:'أدخل رقم هاتف صحيح.',yesH:"قلوبنا سعيدة بحضوركم! 🤍",yes:"شكرًا لمشاركتنا فرحتنا، وجودكم يزيد يومنا جمالًا. نتطلع للاحتفال معكم وصنع أجمل الذكريات! ♡",noH:"سنفتقدكم 🤍",no:"شكرًا لإبلاغنا، ستكونون في قلوبنا يوم فرحتنا. ♡",prev:'وضع المعاينة: لم يتم حفظ هذا الرد.',nomusic:'ملف الموسيقى غير موجود.',fail:'تعذر الإرسال. حاول مرة أخرى.'}
 };
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),3500)};
-// language (no reload, scroll preserved)
 function setLang(l){const y=scrollY;lang=l;const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
  $$('[data-lang]').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
  $('#n').placeholder=l==='ar'?'اسمك':'Your name';$('#msg').placeholder=l==='ar'?'كلمات من القلب':'Words from the heart';
  $('#ok').style.display==='block'&&showOk();scrollTo(0,y)}
 $$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
-// petals
 (()=>{const p=$('#petals');for(let i=0;i<14;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.animationDuration=11+Math.random()*10+'s';e.style.animationDelay=-Math.random()*20+'s';e.style.transform='scale('+(.6+Math.random()*.8)+')';p.appendChild(e)}})();
-// envelope + music
 const aud=$('#aud');let want=false;
-function playMusic(){aud.play().then(()=>{$('#music').classList.add('play')}).catch(()=>{$('#music').classList.remove('play')})}
+function playMusic(){aud.play().then(()=>$('#music').classList.add('play')).catch(()=>$('#music').classList.remove('play'))}
 aud.addEventListener('error',()=>{$('#music').classList.remove('play');if(want)toast(T[lang].nomusic)});
 $('#openBtn').onclick=()=>{want=true;$('#openBtn').disabled=true;$('#env').classList.add('opened');playMusic();
- setTimeout(()=>{$('#intro').classList.add('gone');document.body.classList.add('open')},3600)};
+ setTimeout(()=>$('#intro').classList.add('rv'),3200)};
+$('#enterBtn').onclick=()=>{$('#intro').classList.add('gone');document.body.classList.add('open')};
 $('#music').onclick=()=>{want=true;if(aud.paused){playMusic()}else{aud.pause();$('#music').classList.remove('play')}};
-// reveal on scroll
 const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.15});
 $$('section').forEach(s=>io.observe(s));
-// calendar (Google Calendar link, Cairo timezone)
 (()=>{const c=CONFIG.date,p=n=>String(n).padStart(2,'0');const st=`${c.y}${p(c.m)}${p(c.d)}T${p(c.h)}${p(c.min)}00`;
  const e=new Date(Date.UTC(c.y,c.m-1,c.d,c.h-CONFIG.utcOffsetHours+CONFIG.durationHours,c.min));
  const en=`${e.getUTCFullYear()}${p(e.getUTCMonth()+1)}${p(e.getUTCDate())}T${p(e.getUTCHours()+CONFIG.utcOffsetHours)}${p(e.getUTCMinutes())}00`;
- $('#calBtn').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tarek & Toka Wedding')+'&dates='+st+'/'+en+'&ctz=Africa/Cairo&location='+encodeURIComponent(CONFIG.venue+', '+CONFIG.address)}
-)();
-// countdown (Cairo 18:00 = 16:00 UTC in January)
+ $('#calBtn').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('Tarek & Toka Wedding')+'&dates='+st+'/'+en+'&ctz=Africa/Cairo&location='+encodeURIComponent(CONFIG.venue+', '+CONFIG.address)})();
 const target=Date.UTC(CONFIG.date.y,CONFIG.date.m-1,CONFIG.date.d,CONFIG.date.h-CONFIG.utcOffsetHours,CONFIG.date.min);
 const prev={};
 function tick(){let diff=target-Date.now();if(diff<=0){$('#cd').style.display='none';$('#done').style.display='block';return}
  const v={d:Math.floor(diff/864e5),h:Math.floor(diff/36e5)%24,m:Math.floor(diff/6e4)%60,s:Math.floor(diff/1e3)%60};
  for(const k in v){if(prev[k]!==v[k]){const el=document.getElementById(k);el.textContent=v[k].toLocaleString(lang==='ar'?'ar-EG':'en-US');el.classList.remove('t');void el.offsetWidth;el.classList.add('t');prev[k]=v[k]}}}
 tick();setInterval(tick,1000);
-// RSVP
 $$('input[name=a]').forEach(r=>r.onchange=()=>$('#cnt').style.display=r.value==='yes'?'block':'none');
-function showOk(){const a=document.querySelector('input[name=a]:checked').value;$('#okt').textContent=T[lang][a];$('#prev').textContent=CONFIG.rsvpEndpoint?'':T[lang].prev;$('#f').style.display='none';$('#ok').style.display='block'}
+function showOk(){const a=document.querySelector('input[name=a]:checked').value;$('#okh').textContent=T[lang][a+'H'];$('#okt').textContent=T[lang][a];$('#prev').textContent=CONFIG.rsvpEndpoint?'':T[lang].prev;$('#f').style.display='none';$('#ok').style.display='block'}
 let sending=false;
 $('#f').addEventListener('submit',async ev=>{ev.preventDefault();if(sending)return;const t=T[lang];
  const name=$('#n').value.trim(),a=document.querySelector('input[name=a]:checked'),c=+$('#c').value,ph=$('#p').value.trim();let bad=false;
