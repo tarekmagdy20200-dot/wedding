@@ -173,6 +173,7 @@ html[lang=ar] .pl{font-size:.9em}
 .lp{box-shadow:0 4px 14px #0002}
 .lp button{font-size:1rem;padding:10px 24px;min-height:44px}
 #bar .pill button{min-height:40px;padding:8px 14px;font-size:.85rem;touch-action:manipulation}
+.deco.tl,.deco.tr,.deco.bl,.deco.br{-webkit-mask-image:none;mask-image:none}
 </style>
 </head>
 <body>
@@ -283,6 +284,8 @@ const CONFIG={
  durationHours:3, // placeholder event length, change if you like
  venue:'The Guard Hotel',
  address:'El Saaqah Street, off El Thawra Street, Sheraton Al Matar, El Nozha, Cairo, Egypt',
+ music:'romantic-piano.mp3', // song file name in your repository
+ musicVersion:2, // raise this number after replacing the song
  rsvpEndpoint:'https://tizckegwepsfzlicvxdz.supabase.co/functions/v1/rapid-task'
 };
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -298,7 +301,7 @@ function setLang(l){const secs=$$('section'),cur=secs.filter(x=>x.getBoundingCli
  $('#ok').style.display==='block'&&showOk();scrollTo({top:scrollY+cur.getBoundingClientRect().top-off,behavior:'instant'})}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-lang]');if(b)setLang(b.dataset.lang)});
 (()=>{const p=$('#petals');for(let i=0;i<14;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.animationDuration=11+Math.random()*10+'s';e.style.animationDelay=-Math.random()*20+'s';e.style.transform='scale('+(.6+Math.random()*.8)+')';p.appendChild(e)}})();
-const aud=$('#aud');let want=false;
+const aud=$('#aud');aud.src=CONFIG.music+'?v='+CONFIG.musicVersion;let want=false;
 function playMusic(){aud.play().then(()=>$('#music').classList.add('play')).catch(()=>$('#music').classList.remove('play'))}
 aud.addEventListener('error',()=>{$('#music').classList.remove('play');if(want)toast(T[lang].nomusic)});
 $('#openBtn').onclick=()=>{want=true;$('#openBtn').disabled=true;$('#env').classList.add('opened');playMusic();
