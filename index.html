@@ -187,6 +187,7 @@ input.bad:focus{outline-color:#d12a2a}
 .opts.bad .opt{border-color:#d12a2a;background:#fff3f3}
 .shake{animation:shk .4s}
 @keyframes shk{20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+#p{text-align:left}
 </style>
 </head>
 <body>
@@ -279,7 +280,7 @@ input.bad:focus{outline-color:#d12a2a}
 <div id="cnt" style="display:none"><label for="c" class="req"><span data-l="en">Number of attendees</span><span data-l="ar">عدد الحضور</span></label>
 <input id="c" type="number" min="1" max="10" inputmode="numeric" value="1"><div class="err" id="ec"></div></div>
 <label for="p" class="req"><span data-l="en">Phone number</span><span data-l="ar">رقم الهاتف</span></label>
-<input id="p" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" aria-required="true"><div class="err" id="ep"></div>
+<input id="p" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="22" placeholder="01012345678" aria-required="true"><div class="err" id="ep"></div>
 <label for="msg"><span data-l="en">Leave Us Some Love</span><span data-l="ar">اتركوا لنا بعض الحب</span></label>
 <textarea id="msg" rows="3" maxlength="400"></textarea>
 <input id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;top:0;left:0;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0;pointer-events:none">
@@ -304,8 +305,8 @@ const CONFIG={
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 let lang='en';
 const T={
- en:{req:'Please enter your name.',att:'Please choose an option.',cnt:'Enter a number from 1 to 10.',ph:'Enter a valid phone number.',phReq:'Phone number is required.',yesH:"Our Hearts Are Happy You're Coming! 🤍",yes:"Thank you for sharing our happiness. We can't wait to celebrate love and make beautiful memories together! ♡",noH:"We'll Miss You 🤍",no:"Thank you for letting us know. You will be in our hearts on our special day. ♡",prev:'Preview mode: this response was not saved.',nomusic:'Music file not found.',tap:'Tap the music button (top corner) to play the song.',fail:'Could not send. Please try again.'},
- ar:{req:'يرجى إدخال الاسم.',att:'يرجى اختيار أحد الخيارين.',cnt:'أدخل رقمًا من ١ إلى ١٠.',ph:'أدخل رقم هاتف صحيح.',phReq:'رقم الهاتف مطلوب.',yesH:"قلوبنا سعيدة بحضوركم! 🤍",yes:"شكرًا لمشاركتنا فرحتنا، وجودكم يزيد يومنا جمالًا. نتطلع للاحتفال معكم وصنع أجمل الذكريات! ♡",noH:"سنفتقدكم 🤍",no:"شكرًا لإبلاغنا، ستكونون في قلوبنا يوم فرحتنا. ♡",prev:'وضع المعاينة: لم يتم حفظ هذا الرد.',nomusic:'ملف الموسيقى غير موجود.',tap:'اضغط على زر الموسيقى (أعلى الصفحة) لتشغيل الأغنية.',fail:'تعذر الإرسال. حاول مرة أخرى.'}
+ en:{req:'Please enter your name.',att:'Please choose an option.',cnt:'Enter a number from 1 to 10.',ph:'Enter your full mobile number: Egypt (01012345678 or +20…) or Saudi (0501234567 or +966…).',phReq:'Phone number is required.',yesH:"Our Hearts Are Happy You're Coming! 🤍",yes:"Thank you for sharing our happiness. We can't wait to celebrate love and make beautiful memories together! ♡",noH:"We'll Miss You 🤍",no:"Thank you for letting us know. You will be in our hearts on our special day. ♡",prev:'Preview mode: this response was not saved.',nomusic:'Music file not found.',tap:'Tap the music button (top corner) to play the song.',fail:'Could not send. Please try again.'},
+ ar:{req:'يرجى إدخال الاسم.',att:'يرجى اختيار أحد الخيارين.',cnt:'أدخل رقمًا من ١ إلى ١٠.',ph:'أدخل رقم الموبايل كاملًا: مصر (01012345678 أو ‎+20…) أو السعودية (0501234567 أو ‎+966…).',phReq:'رقم الهاتف مطلوب.',yesH:"قلوبنا سعيدة بحضوركم! 🤍",yes:"شكرًا لمشاركتنا فرحتنا، وجودكم يزيد يومنا جمالًا. نتطلع للاحتفال معكم وصنع أجمل الذكريات! ♡",noH:"سنفتقدكم 🤍",no:"شكرًا لإبلاغنا، ستكونون في قلوبنا يوم فرحتنا. ♡",prev:'وضع المعاينة: لم يتم حفظ هذا الرد.',nomusic:'ملف الموسيقى غير موجود.',tap:'اضغط على زر الموسيقى (أعلى الصفحة) لتشغيل الأغنية.',fail:'تعذر الإرسال. حاول مرة أخرى.'}
 };
 const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),3500)};
 function setLang(l){const secs=$$('section'),cur=secs.filter(x=>x.getBoundingClientRect().top<=innerHeight*.35).pop()||secs[0],off=cur.getBoundingClientRect().top;lang=l;try{localStorage.setItem('lang',l)}catch(e){}$$('.err').forEach(e=>e.textContent='');$$('.bad').forEach(e=>e.classList.remove('bad'));const h=document.documentElement;h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
@@ -339,18 +340,18 @@ function showOk(){const a=document.querySelector('input[name=a]:checked').value;
 $$('input[name=a]').forEach(r=>r.addEventListener('change',()=>{$('.opts').classList.remove('bad');$('#ea').textContent=''}));
 let sending=false;
 $('#f').addEventListener('submit',async ev=>{ev.preventDefault();if(sending)return;const t=T[lang];
- const name=$('#n').value.trim(),a=document.querySelector('input[name=a]:checked'),c=+$('#c').value,ph=$('#p').value.trim().replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776);let bad=false;
+ const name=$('#n').value.trim(),a=document.querySelector('input[name=a]:checked'),c=+$('#c').value,ph=$('#p').value.trim().replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776).replace(/[\s\-().]/g,'');const pn=ph.replace(/^(\+|00)/,''),m1=/^(?:20)?0?(1[0125]\d{8})$/.exec(pn),m2=/^(?:966)?0?(5\d{8})$/.exec(pn),pfull=m1?'+20'+m1[1]:(m2?'+966'+m2[1]:'');let bad=false;
  $('#en').textContent=name.length<2?(bad=true,t.req):'';
  $('#ea').textContent=a?'':(bad=true,t.att);
  $('#ec').textContent=(a&&a.value==='yes'&&!(Number.isInteger(c)&&c>=1&&c<=10))?(bad=true,t.cnt):'';
- $('#ep').textContent=!ph?(bad=true,t.phReq):(!/^\+?[0-9\s\-]{7,18}$/.test(ph)?(bad=true,t.ph):'');
+ $('#ep').textContent=!ph?(bad=true,t.phReq):(!pfull?(bad=true,t.ph):'');
  [['#n','#en'],['#c','#ec'],['#p','#ep']].forEach(x=>$(x[0]).classList.toggle('bad',!!$(x[1]).textContent));$('.opts').classList.toggle('bad',!!$('#ea').textContent);
  if(bad){const f=['#n','.opts','#c','#p'].map(x=>$(x)).filter(x=>x.classList.contains('bad')&&x.offsetParent)[0];
   if(f){f.scrollIntoView({block:'center',behavior:'smooth'});if(f.tagName==='INPUT')f.focus({preventScroll:true})}
   $('#f').classList.remove('shake');void $('#f').offsetWidth;$('#f').classList.add('shake')}
  if(bad||$('#hp').value)return;
  sending=true;$('#sb').disabled=true;
- const body={guest_name:name,attendance:a.value,attendee_count:a.value==='yes'?c:0,phone:ph||null,message:$('#msg').value.trim()||null};
+ const body={guest_name:name,attendance:a.value,attendee_count:a.value==='yes'?c:0,phone:pfull,message:$('#msg').value.trim()||null};
  try{if(CONFIG.rsvpEndpoint){const r=await fetch(CONFIG.rsvpEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});if(!r.ok)throw 0}
   showOk()}catch(e){sending=false;$('#sb').disabled=false;toast(t.fail)}});
 let sv='en';try{sv=localStorage.getItem('lang')||'en'}catch(e){}setLang(sv==='ar'?'ar':'en');
